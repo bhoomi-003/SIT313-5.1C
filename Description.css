@@ -1,0 +1,10 @@
+.style{
+    background-color: rgba(211, 211, 211, 0.5);
+    box-sizing: border-box;
+    border: 2px ;
+    padding: 5px;
+}
+
+.align{
+    text-align: left;
+}
